@@ -11,6 +11,7 @@
 2. crop out outside color bar
 3. count number of drop-points available
 4. remove background gradient
+5. deal with bottom left arrow
 
 ## Strategy 1 (brute force)
 * find track and create point-wise representation along mid-rift of lines
